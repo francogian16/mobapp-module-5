@@ -87,11 +87,3 @@ src/
   hooks/            useReduceMotion
   lib/              the database, and the rules for builds and listings
 ```
-
-## For teachers
-
-- To change lesson text or quizzes, edit the files in `src/content`. To add a step, add an object to `steps`.
-- `npm run check:solutions` runs the checks against the sample solutions. All of them should pass.
-- To hide the answers, delete `src/exercises/solutions`, then remove `Target` and the solution imports from `src/exercises/index.ts`, `src/exercises/previews.tsx` and `src/app/preview/[id].tsx`.
-- Store prices, free plan limits and review rules come from the slides, checked in January 2027. They are in `src/demos/publishing`, `src/demos/build` and `src/content`. Check them each term.
-- The lessons work without internet once the app is loaded. Only step 8 of Lesson 4 needs it.
