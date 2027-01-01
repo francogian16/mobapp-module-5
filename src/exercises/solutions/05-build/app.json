@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Tipid Notes",
+    "slug": "tipid-notes",
+    "version": "1.0.0",
+    "icon": "./assets/images/icon.png",
+    "orientation": "default",
+    "android": {
+      "package": "ph.tipidnotes.app"
+    }
+  }
+}

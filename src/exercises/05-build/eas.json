@@ -1,0 +1,13 @@
+{
+  "build": {
+    "preview": {
+      "distribution": "store"
+    },
+    "production": {
+      "environment": "production",
+      "android": {
+        "buildType": "apk"
+      }
+    }
+  }
+}
